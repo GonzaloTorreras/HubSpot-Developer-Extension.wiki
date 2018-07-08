@@ -30,6 +30,14 @@ This tool checks the Google Page Speed Insights scores for desktop and mobile fo
 ## The **Develop** tab
 This where you will find buttons for quick-access to HubSpot documentation, Community forums, and the Design Manager theme controls.
 
+### Documentation
+These are quick links to the most frequently accessed HubSpot HubL Documentation. They open in a new tab.
+
+### Community
+These are the quick links to the HubSpot forums.
+
+### Dark Theme
+If you prefer Dark interfaces for development we have an optional dark theme built into the extension that you can toggle on. Doing so changes the colors of the interface to be darker and easier on the eyes.
 
 
 
