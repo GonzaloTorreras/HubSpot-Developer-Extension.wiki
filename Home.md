@@ -2,7 +2,7 @@ Thank you for checking out the extension.
 
 We realize that there are some functions of this extension that are not immediately obvious. So let us break them down for you.
 
-![Extension debug tab](https://spin.d.pr/dSMJ26+)
+![Extension debug tab](https://spin.d.pr/fn6V7c+)
 
 # Tabs
 The extension is divided into two tabs, **Debug** and **Develop**. The extension automatically pulls up the most appropriate tab based on what you're looking at.
