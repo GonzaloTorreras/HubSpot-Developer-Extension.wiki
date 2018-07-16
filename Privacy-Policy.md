@@ -9,9 +9,10 @@ Broken down very simply we track(or plan to track):
 * views of the Options page
 * clicks to all of the buttons on the Debug Tab
 * clicks to all of the buttons on the Develop Tab
+* We have the "demographics" feature of Google Analytics installed, this is to get an idea of the types of people that develop on the HubSpot platform. 
 * interactions with the toggle switches on the Develop Tab.
 All of this data is stored anonymized per the methods Google Analytics uses.
-We also do have the "demographics" feature of Google Analytics installed, this is to get an idea of the types of people that develop on the HubSpot platform. 
+
 
 We do NOT track and do NOT plan to track:
 * HubIDs
