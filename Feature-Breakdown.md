@@ -37,7 +37,18 @@ These are quick links to the most frequently accessed HubSpot HubL Documentation
 These are the quick links to the HubSpot forums.
 
 ### Dark Theme
-If you prefer Dark interfaces for development we have an optional dark theme built into the extension that you can toggle on. Doing so changes the colors of the interface to be darker and easier on the eyes.
+If you prefer Dark interfaces for development we have an optional dark theme built into the extension that you can toggle on. Doing so changes the colors of the interface to be darker and easier on the eyes. There are so many changes here it's too hard to note them all individually.
 
+### Developer Menu and UI Tweaks(available in v1.03)
+This enables a new menu in the main HubSpot Nav that adds links to all of the commonly used tools for developers
+* Design Manager
+* HubDB
+* Content Staging
+* Advanced Menus
+* Content Settings
 
+This also controls UI Tweaks
+* Mac Cursor change which inverts the cursor for mac users to improve visibility. 
+* The horizontal scrollbar for the tabs has a z-index issue causing it to display over the top of modals and other interfaces, we tweak this to prevent this issue.
+* (removed) Adjustment that moved the revert buttons and help buttons to the footer status bar.(HubSpot liked our change and added it to the core, we've removed this from the extension to prevent conflict.)
 
