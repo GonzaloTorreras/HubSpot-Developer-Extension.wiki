@@ -9,7 +9,8 @@ Once on this screen you will see an option that says "Developer Mode". Toggle it
 
 Congrats you should be seeing the latest version of the extension.
 
-## The less reliable but less techie way, completely quit out of Google Chrome and re-open it. The extension should be updated, if it's not you could look on the chrome://extensions screen and if it's not showing the most recent version compared to our releases page then you can try the Sure Fire way above.
+## The less reliable but less techie way
+completely quit out of Google Chrome and re-open it. The extension should be updated, if it's not you could look on the chrome://extensions screen and if it's not showing the most recent version compared to our releases page then you can try the Sure Fire way above.
 
 ## The slowest way
 You can wait for updates to roll out to you over time, we've noticed that updates tend to take about a week maybe a week and a half to roll out to our users. 
