@@ -1,7 +1,10 @@
 # Installing
-Thank you for your interest in testing! [Install the beta version from the Chrome Webstore](https://chrome.google.com/webstore/detail/hubspot-developer-extensi/ekcdcnpdndaccmnhihjegjaoboojinje)
+Thank you for your interest in testing! 
+You should understand before installing that the beta version is likely to be less stable than the production version of the extension, the trade off being that you get to try new features earlier help shape the extension by providing feedback on features before they're released.
 
-After installing it is encouraged that you disable the stable version of the extension. (you can identify which is which by knowing the beta version will *always* be a higher version number). The two versions of the extension can conflict if you use the dark theme and Dev Menu/UI Tweaks.
+[Install the beta version from the Chrome Webstore](https://chrome.google.com/webstore/detail/hubspot-developer-extensi/ekcdcnpdndaccmnhihjegjaoboojinje)
+
+**After installing it is encouraged that you disable the stable version of the extension.** (you can identify which is which by knowing the beta version will *always* be a higher version number). The two versions of the extension can conflict if you use the dark theme and Dev Menu/UI Tweaks.
 
 Also your settings from the stable version do not sync to the beta version nor vice versa, they act as if they are separate extensions. So you will need to toggle any settings that you want on.
 
