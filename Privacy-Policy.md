@@ -1,23 +1,25 @@
 We're going to keep this quick and simple.
 
-We don't collect any identifiable information about you. We do track the number of installs, uninstalls, current number of users with the app installed, and impressions. These statistics are all provided and stored by Google.
+We don't collect any identifiable information about you, nor the portals you access on HubSpot. We do track the number of installs, uninstalls, current number of users with the app installed, and impressions. These statistics are all provided and stored by Google.
 
-We may track events, for example, if you click a button in the extension we may log it with the purpose of identifying the most commonly used features and identify features that are not being used. We do not track any interactions outside of the extension's popup and options screen. We use Google Analytics and basic stats that the Google Chrome developer dashboard provides. 
+We may track events, for example, if you click a button or use a keyboard shortcut in the extension we may log it with the purpose of identifying the most commonly used features and identify features that are not being used. We do not track any interactions outside of the extension's popup, options screen, and injected developer menu. We use Google Analytics and basic stats that the Google Chrome developer dashboard provides. 
 
 Broken down very simply we track(or plan to track):
 * views of the extension popup
 * views of the Options page
 * clicks to all of the buttons on the Debug Tab
 * clicks to all of the buttons on the Develop Tab
-* We have the "demographics" feature of Google Analytics installed, this is to get an idea of the types of people that develop on the HubSpot platform. 
-* interactions with the toggle switches on the Develop Tab.
+* We have the "demographics" feature of Google Analytics installed, this is to get an idea of the types of people that develop on the HubSpot platform. Though for extensions this functionality is more limited in what it can do than the normal version of the feature.
+* Interactions with the toggle switches on the Develop Tab.
+* Interactions with the developer Menu
+* Error and bug data
 All of this data is stored anonymized per the methods Google Analytics uses.
 
 
 We do NOT track and do NOT plan to track:
 * HubIDs
 * any personally identifiable information.
-* Your activity on any websites, including HubSpot.
+* Your activity on any websites, including HubSpot (outside of the injected functionality we provide).
 
 This data may be shared publicly only in aggregate and anonymized with the other developers involved in the development of this chrome extension, as well as with HubSpot. The data will never be personally identifiable or individualized. 
 
