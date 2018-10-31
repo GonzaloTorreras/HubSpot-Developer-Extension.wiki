@@ -2,6 +2,8 @@ Thank you for checking out the extension.
 
 We realize that there are some functions of this extension that are not immediately obvious. So let us break them down for you.
 
+[Update: AJ Laporte's post walking through the features is actually better than what's presented here so I encourage you check out his post.](http://blog.wsol.com/the-unofficial-hubspot-developer-extension-for-google-chrome)
+
 ![Extension debug tab](https://spin.d.pr/fn6V7c+)
 
 # Tabs
