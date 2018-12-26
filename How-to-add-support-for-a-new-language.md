@@ -1,0 +1,13 @@
+The extension is written in a simple format so that adding support for multiple languages is relatively easy.
+
+There is a folder where all of the language information is stored:
+[/_locales/](https://github.com/williamspiro/HubSpot-Developer-Extension/tree/master/_locales)
+
+For each language we need to add a folder with the internationalized language code for the folder name as it's name: https://www.science.co.il/language/Codes.php
+
+Then we clone the English Messages file to our new language folder
+[/_locales/en/messages.json](https://github.com/williamspiro/HubSpot-Developer-Extension/blob/master/_locales/en/messages.json)
+
+Change all of the relevant text strings to the language or dialect we're trying to add support for. You only need to change the "message" variable, not the description, the description is just for our reference to make it easy to identify.
+
+Once you've updated those text strings submit a pull request or put up an issue with your version of the file and we'll help get it merged in. Thank you so much for helping translate the extension!
