@@ -10,9 +10,10 @@ So our goal is to support all of those languages with the chrome extension.
 
 Our current language support
 * English
-* Spanish - coming in v1.03
-* German - coming in v1.04
-* Japanese - no concrete plans as we do not yet have Japanese volunteers.(If you speak Japanese we'd appreciate the help!)
+* Spanish 
+* German 
+* Japanese
+* French
 
 The extension is built English first simply because for many of the developers working on the extension English is their primary language and some do not speak another of these languages well enough to translate.
 
