@@ -21,4 +21,4 @@ So to continue to release features in a timely manner there may be times when a 
 
 In the extension's code to keep things from getting messy comments will always be in English unless referring to a translation.
 
-We will create a page detailing how to update translations in the code later. It's pretty easy.
+[Want to help translate the extension? Here's how to add support for a new language or dialect](https://github.com/williamspiro/HubSpot-Developer-Extension/wiki/How-to-add-support-for-a-new-language)
