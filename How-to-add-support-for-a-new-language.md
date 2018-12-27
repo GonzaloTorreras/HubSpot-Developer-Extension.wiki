@@ -1,4 +1,4 @@
-The extension is written in a simple format so that adding support for multiple languages is relatively easy.
+The extension is written in a simple format so that adding support for multiple languages is relatively easy, and doesn't really require any programming/coding skills, just your human language skills. Your help will help tons of people get access to a new tool to enable them to build better HubSpot sites more efficiently.
 
 There is a folder where all of the language information is stored:
 [/_locales/](https://github.com/williamspiro/HubSpot-Developer-Extension/tree/master/_locales)
