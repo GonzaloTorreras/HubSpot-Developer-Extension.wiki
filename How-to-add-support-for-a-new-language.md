@@ -8,6 +8,8 @@ For each language we need to add a folder with the internationalized language co
 Then we clone the English Messages file to our new language folder
 [/_locales/en/messages.json](https://github.com/williamspiro/HubSpot-Developer-Extension/blob/master/_locales/en/messages.json)
 
+![Screenshot of messages file](https://spin.d.pr/fTlHGr+)
+
 Change all of the relevant text strings to the language or dialect we're trying to add support for. You only need to change the "message" variable, not the description, the description is just for our reference to make it easy to identify.
 
 Once you've updated those text strings submit a pull request or put up an issue with your version of the file and we'll help get it merged in. Done! huzzah! You've helped us add or update a translation! Thank you so much for helping translate the extension!
