@@ -15,5 +15,5 @@ Here's how you do this:
 2. go to the page you're experiencing the issue on, click the extension's icon, then click "Bust Cache". BLAM there you go!
 3. Now [Check out all of the other features and tools that come with the extension](https://github.com/williamspiro/HubSpot-Developer-Extension/wiki/Feature-Breakdown)
 4. Now be amazing and [please rate the extension in the web store](https://chrome.google.com/webstore/detail/hubspot-developer-extensi/gebemkdecnlgbcanplbgdpcffpdnfdfo) - the more ratings, the more people discover the extension, the more people who discover the extension the more people who contribute to the extension.
-5. Join our channel #developer-extension in the official HubSpot Developer Slack.
+5. Join our channel #developer-extension in the official HubSpot Developer Slack. We regularly get feedback from the community and implement it, we also notify of updates and upcoming features through this Slack.
 6. [Contribute to the extension.](https://github.com/williamspiro/HubSpot-Developer-Extension)
