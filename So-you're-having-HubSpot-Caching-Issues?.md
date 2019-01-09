@@ -6,7 +6,7 @@ Let me first explain some things:
 * HubSpot uses cloudflare and server-side caching.
 * HubSpot occasionally fails to clear the cache for pages when certain types of files or elements are updated on a page.
 * These issues resolve themselves generally within 15 - 30 minutes. Due to the CDN people in different parts of the world will see the updates faster than others.
-* That's a long time to wait to see your changes take effect when you're developing. The Chrome Extension helps you see what the page will be like once the cache has been updated. It does not clear the cache for everyone, just you.
+* That's a long time to wait to see your changes take effect when you're developing. The Chrome Extension helps you see what the page will be like once the cache has been updated. It does not clear the cache for everyone, just you. It also does not affect your local browser cache - so it's fast and allows your browser to keep rendering fast.
 * It does give you a link however you can share to someone after you make a change, allowing them to see the page in that new state as well.
 
 Here's how you do this:
