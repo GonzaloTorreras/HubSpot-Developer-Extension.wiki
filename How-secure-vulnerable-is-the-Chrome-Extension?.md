@@ -7,3 +7,6 @@ We take user privacy very seriously, there is no functionality built in that wou
 That said, since the extension uses query parameters for many of it's functions the servers of the site you use them on can likely see those parameters being used. Seeing as it's probably always going to be HubSpot sites, that means HubSpot may be able to tell when the parameters are used, and since they have their normal analytics script installed theoretically HubSpot could tie that data to a contact record in HubSpot. Again though likely you'll only use the extension on your own HS sites and client sites so that shouldn't be a big deal.
 
 If you know a thing or two about infosec, we would encourage you to look through our github and see if you can find any security holes. If you do please let us know and we will do our best to patch it quickly. We don't have money for a bounty program, the extension is free, so just know your efforts will help the HS developer community as a whole.
+
+Security tests run against the chrome extension:
+* Doliere Some Extension Analyzer - checks against Exposed/vulnerable APIs #191 - passed, nothing exploitable.
