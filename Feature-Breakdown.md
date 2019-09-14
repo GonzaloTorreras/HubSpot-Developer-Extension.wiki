@@ -41,7 +41,7 @@ These are the quick links to the HubSpot forums.
 ### Dark Theme
 If you prefer Dark interfaces for development we have an optional dark theme built into the extension that you can toggle on. Doing so changes the colors of the interface to be darker and easier on the eyes. There are so many changes here it's too hard to note them all individually.
 
-### Developer Menu and UI Tweaks(available in v1.03)
+### Developer Menu and UI Tweaks
 This enables a new menu in the main HubSpot Nav that adds links to all of the commonly used tools for developers
 * Design Manager
 * HubDB
